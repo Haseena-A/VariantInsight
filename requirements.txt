@@ -1,0 +1,22 @@
+# Core data science
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Plotting — matplotlib/seaborn (always available)
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Plotting — high-quality alternative (optional)
+# plotnine>=0.12.0
+# plotnine-prism>=0.2.0
+
+# VCF parsing (required for real VEP/SNPEff VCF output)
+cyvcf2>=0.30.0
+
+# Excel export
+xlsxwriter>=3.0.0
+openpyxl>=3.0.0
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
